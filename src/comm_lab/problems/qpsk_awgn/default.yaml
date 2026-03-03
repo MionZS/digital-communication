@@ -1,0 +1,17 @@
+# BER of BPSK/QPSK over AWGN — default configuration
+problem: qpsk_awgn
+
+seed: 42
+n_bits: 100000
+ebn0_db_range:
+  start: 0
+  stop: 12
+  step: 1
+
+modulations:
+  - order: 2   # BPSK
+  - order: 4   # QPSK
+
+export:
+  formats: [svg, png]
+  dest: exports/figures
