@@ -1,0 +1,2 @@
+# This directory contains generated run snapshots (gitignored).
+# Run `comm-lab run <problem>` or `python -m comm_lab.run --problem <name>` to populate it.

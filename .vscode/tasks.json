@@ -1,0 +1,26 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run Tests",
+      "type": "shell",
+      "command": "uv run pytest",
+      "group": {"kind": "test", "isDefault": true},
+      "presentation": {"reveal": "always"}
+    },
+    {
+      "label": "Launch Jupyter Lab",
+      "type": "shell",
+      "command": "uv run jupyter lab",
+      "group": "build",
+      "presentation": {"reveal": "always"}
+    },
+    {
+      "label": "Lint (ruff)",
+      "type": "shell",
+      "command": "uv run ruff check src tests",
+      "group": "build",
+      "presentation": {"reveal": "always"}
+    }
+  ]
+}
